@@ -41,3 +41,5 @@ Welcome to the achARya wiki!
 12:53 Uploaded files to GitHub
 
 1:44 Completed one scene in the UI
+
+3:09 Completed UI for 1 book . Starting work on next scene
