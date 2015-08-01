@@ -18,3 +18,4 @@ Welcome to the achARya wiki!
 
 5:00 Devised new Business model
 
+5:10 Continued work on UI after coffee break
