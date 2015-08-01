@@ -35,3 +35,5 @@ Welcome to the achARya wiki!
 10:26 Tweaking UI to make it more presentable
 
 10:55 Selected a font for the app
+
+11:57 Started exporting UI packages
