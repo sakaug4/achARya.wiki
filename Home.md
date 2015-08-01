@@ -15,3 +15,6 @@ Welcome to the achARya wiki!
 4:12 Fixed camera issues.
 
 4:26 Fixed clipping issue.
+
+5:00 Devised new Business model
+
