@@ -29,3 +29,6 @@ Welcome to the achARya wiki!
 7:09 Continued work after attending Seminar on Entrepreneurship
 
 8:24 Started work after dinner break
+
+10:04 Added video for autoplay,paused play and full screen
+
