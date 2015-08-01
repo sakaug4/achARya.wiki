@@ -1,0 +1,17 @@
+Welcome to the achARya wiki!
+
+1:00 Lunch at last!
+
+1:30 Modified the Business model to a more realistic one.
+
+1:59 Started shifting packages accross laptops.
+
+2:21 Shifted to previous version of unity due to compatibility issues
+
+2:55 Implemented AR heart model (3D) for the ncert text book
+
+3:45 Fixing camera issues
+
+4:12 Fixed camera issues.
+
+4:26 Fixed clipping issue.
