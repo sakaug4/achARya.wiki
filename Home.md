@@ -32,3 +32,4 @@ Welcome to the achARya wiki!
 
 10:04 Added video for autoplay,paused play and full screen
 
+10:26 Tweaking UI to make it more presentable
