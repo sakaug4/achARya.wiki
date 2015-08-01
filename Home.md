@@ -22,4 +22,6 @@ Welcome to the achARya wiki!
 
 5:42 Completed rotation on 2 axes for the heart
 
+5:50 Completed one portion of UI
+
 5:57 Started work on adding video
