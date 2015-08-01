@@ -25,3 +25,5 @@ Welcome to the achARya wiki!
 5:50 Completed one portion of UI
 
 5:57 Started work on adding video
+
+7:09 Continued work after attending Seminar on Entrepreneurship
