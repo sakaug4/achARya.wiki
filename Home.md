@@ -1,45 +1,49 @@
 Welcome to the achARya wiki!
 
-1:00 Lunch at last!
+1:00pm Lunch at last!
 
-1:30 Modified the Business model to a more realistic one.
+1:30pm Modified the Business model to a more realistic one.
 
-1:59 Started shifting packages accross laptops.
+1:59pm Started shifting packages accross laptops.
 
-2:21 Shifted to previous version of unity due to compatibility issues
+2:21pm Shifted to previous version of unity due to compatibility issues
 
-2:55 Implemented AR heart model (3D) for the ncert text book
+2:55pm Implemented AR heart model (3D) for the ncert text book
 
-3:45 Fixing camera issues
+3:45pm Fixing camera issues
 
-4:12 Fixed camera issues.
+4:12pm Fixed camera issues.
 
-4:26 Fixed clipping issue.
+4:26pm Fixed clipping issue.
 
-5:00 Devised new Business model
+5:00pm Devised new Business model
 
-5:10 Continued work on UI after coffee break
+5:10pm Continued work on UI after coffee break
 
-5:42 Completed rotation on 2 axes for the heart
+5:42pm Completed rotation on 2 axes for the heart
 
-5:50 Completed one portion of UI
+5:50pm Completed one portion of UI
 
-5:57 Started work on adding video
+5:57pm Started work on adding video
 
-7:09 Continued work after attending Seminar on Entrepreneurship
+7:09pm Continued work after attending Seminar on Entrepreneurship
 
-8:24 Started work after dinner break
+8:24pm Started work after dinner break
 
-10:04 Added video for autoplay,paused play and full screen
+10:04pm Added video for autoplay,paused play and full screen
 
-10:26 Tweaking UI to make it more presentable
+10:26pm Tweaking UI to make it more presentable
 
-10:55 Selected a font for the app
+10:55pm Selected a font for the app
 
-11:57 Started exporting UI packages
+11:57pm Started exporting UI packages
 
-12:53 Uploaded files to GitHub
+12:53am Uploaded files to GitHub
 
-1:44 Completed one scene in the UI
+1:44am Completed one scene in the UI
 
-3:09 Completed UI for 1 book . Starting work on next scene
+3:09am Completed UI for 1 book . Starting work on next scene
+
+5:45am Added models from Book 2
+
+6:32am Fixing screen transitions
