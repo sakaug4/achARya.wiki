@@ -54,3 +54,4 @@ Welcome to the achARya wiki!
 
 9:28am Completed the prototype
 
+10:34am Completed powerpoint presentation for pitch
