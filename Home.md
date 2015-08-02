@@ -55,3 +55,9 @@ Welcome to the achARya wiki!
 9:28am Completed the prototype
 
 10:34am Completed powerpoint presentation for pitch
+
+12:50pm Business model ppt completed
+
+12:50pm Pitch completed
+
+12:50pm Goodbye
