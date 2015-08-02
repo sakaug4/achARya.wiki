@@ -47,3 +47,5 @@ Welcome to the achARya wiki!
 5:45am Added models from Book 2
 
 6:32am Fixing screen transitions
+
+7:27am Fixed multiple bugs
