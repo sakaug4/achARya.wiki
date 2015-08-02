@@ -42,10 +42,15 @@ Welcome to the achARya wiki!
 
 1:44am Completed one scene in the UI
 
-3:09am Completed UI for 1 book . Starting work on next scene
+3:09am Completed UI for 1 book. Starting work on next scene
 
 5:45am Added models from Book 2
 
 6:32am Fixing screen transitions
 
 7:27am Fixed multiple bugs
+
+9:15am Implemented Tap to Focus feature in the AR camera
+
+9:28am Completed the prototype
+
